@@ -278,8 +278,17 @@ The dataset is identified as synthetic. Its source attribution and licensing ter
 
 ## Author
 
-**Financial & Business Performance Analytics Project**
+**Reza Ghorbani**
 
-Developed as an end-to-end portfolio project demonstrating practical skills in financial data analysis, SQL, Python, Excel, data modeling, Power BI, and business intelligence.
+Developed this end-to-end Financial & Business Performance Analytics portfolio project to demonstrate practical skills in financial reporting, data analysis, database management, data modeling, and business intelligence.
 
-**Focus Areas:** Financial Analytics | Business Intelligence | Data Analysis | SQL | Python | Power BI
+**Areas of Interest:**
+- Financial Data Analytics
+- Business Intelligence
+- Financial Reporting & Performance Analysis
+- Data Modeling & Visualization
+- Data Automation
+
+**Technical Skills:** Python | SQL | MySQL | Excel | Power Query | Power BI | DAX
+
+**GitHub:** [Reza9271](https://github.com/Reza9271)
