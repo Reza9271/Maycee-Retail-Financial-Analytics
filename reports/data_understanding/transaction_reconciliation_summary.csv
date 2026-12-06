@@ -1,0 +1,2 @@
+﻿total_transactions,matched_transactions,mismatched_transactions,match_rate_pct,total_transaction_amount,total_items_net_sales,overall_difference,maximum_absolute_difference,average_absolute_difference
+164968,164968,0,100.0,120708096.68,120708096.68,0.0,0.0,0.0

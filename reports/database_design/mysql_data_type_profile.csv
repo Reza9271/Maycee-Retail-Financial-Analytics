@@ -1,0 +1,103 @@
+﻿table_name,column_name,current_data_type,total_rows,null_count,unique_values,max_text_length,minimum_value,maximum_value,observed_decimal_places,date_parse_failures,suggested_mysql_type
+brands,brand_id,str,37,0,37,36.0,,,,,CHAR(36)
+brands,name,str,37,0,37,12.0,,,,,VARCHAR(50)
+brands,country_of_origin,str,37,0,34,2.0,,,,,VARCHAR(50)
+categories,category_id,str,36,0,36,36.0,,,,,CHAR(36)
+categories,name,str,36,0,36,17.0,,,,,VARCHAR(50)
+categories,parent_category_id,str,36,6,6,36.0,,,,,CHAR(36)
+customers,customer_id,str,3157,0,3157,36.0,,,,,CHAR(36)
+customers,first_name,str,3157,0,520,11.0,,,,,VARCHAR(50)
+customers,last_name,str,3157,0,813,11.0,,,,,VARCHAR(50)
+customers,email,str,3157,0,3130,32.0,,,,,VARCHAR(50)
+customers,phone,str,3157,520,2637,15.0,,,,,VARCHAR(50)
+customers,address,str,3157,1,3155,34.0,,,,,VARCHAR(50)
+customers,city,str,3157,1,2814,23.0,,,,,VARCHAR(50)
+customers,country,str,3157,1,1,2.0,,,,,VARCHAR(50)
+customers,loyalty_tier,str,3157,1,4,8.0,,,,,VARCHAR(50)
+customers,age_group,str,3157,1,6,5.0,,,,,VARCHAR(50)
+customers,income_level,str,3157,1,4,8.0,,,,,VARCHAR(50)
+customers,marital_status,str,3157,1,4,8.0,,,,,VARCHAR(50)
+customers,created_at,str,3157,1,3156,19.0,,,,0.0,DATETIME - REVIEW
+date_dim,date_id,str,1095,0,1095,10.0,,,,0.0,DATE
+date_dim,date,str,1095,0,1095,10.0,,,,0.0,DATE
+date_dim,day_of_week,str,1095,0,7,9.0,,,,,VARCHAR(50)
+date_dim,week,int64,1095,0,52,,1.0,52.0,,,INT
+date_dim,month,int64,1095,0,12,,1.0,12.0,,,INT
+date_dim,quarter,int64,1095,0,4,,1.0,4.0,,,INT
+date_dim,year,int64,1095,0,3,,2017.0,2019.0,,,INT
+date_dim,fiscal_year,int64,1095,0,4,,2016.0,2019.0,,,INT
+date_dim,fiscal_quarter,int64,1095,0,4,,1.0,4.0,,,INT
+date_dim,is_holiday,bool,1095,0,2,,,,,,BOOLEAN
+date_dim,season,str,1095,0,4,6.0,,,,,VARCHAR(50)
+date_dim,event_tag,str,1095,1086,9,44.0,,,,,VARCHAR(50)
+districts,district_id,str,35,0,35,36.0,,,,,CHAR(36)
+districts,region_id,str,35,0,8,36.0,,,,,CHAR(36)
+districts,name,str,35,0,35,14.0,,,,,VARCHAR(50)
+items,partition_date,str,420016,0,1095,10.0,,,,0.0,DATE
+items,item_id,str,420016,0,420016,36.0,,,,,CHAR(36)
+items,transaction_id,str,420016,0,164968,36.0,,,,,CHAR(36)
+items,product_id,str,420016,0,342,36.0,,,,,CHAR(36)
+items,promotion_id,str,420016,315050,39,36.0,,,,,CHAR(36)
+items,quantity,int64,420016,0,5,,1.0,5.0,,,INT
+items,unit_price,float64,420016,0,339,,5.1,494.11,2.0,,DECIMAL - REVIEW PRECISION
+items,cost_unit_price,float64,420016,0,333,,1.7,236.53,2.0,,DECIMAL - REVIEW PRECISION
+items,discount_amount,float64,420016,0,2875,,0.0,222.35,2.0,,DECIMAL - REVIEW PRECISION
+items,line_total,float64,420016,0,16173,,2.81,2470.55,2.0,,DECIMAL - REVIEW PRECISION
+items,gross_profit,float64,420016,0,13005,,0.27,1514.05,2.0,,DECIMAL - REVIEW PRECISION
+products,product_id,str,342,0,342,36.0,,,,,CHAR(36)
+products,sku,str,342,0,342,10.0,,,,,VARCHAR(50)
+products,name,str,342,0,160,25.0,,,,,VARCHAR(50)
+products,category_id,str,342,0,30,36.0,,,,,CHAR(36)
+products,brand_id,str,342,0,37,36.0,,,,,CHAR(36)
+products,supplier_id,str,342,0,20,36.0,,,,,CHAR(36)
+products,color,str,342,119,16,10.0,,,,,VARCHAR(50)
+products,size,str,342,59,17,11.0,,,,,VARCHAR(50)
+products,unit_price,float64,342,0,339,,5.1,494.11,2.0,,DECIMAL - REVIEW PRECISION
+products,cost_unit_price,float64,342,0,333,,1.7,236.53,2.0,,DECIMAL - REVIEW PRECISION
+products,launched_at,str,342,0,206,10.0,,,,0.0,DATE
+products,description,str,342,0,342,190.0,,,,,VARCHAR(255)
+promotions,promotion_id,str,45,0,45,36.0,,,,,CHAR(36)
+promotions,name,str,45,0,43,28.0,,,,,VARCHAR(50)
+promotions,type,str,45,0,1,12.0,,,,,VARCHAR(50)
+promotions,value,float64,45,0,23,,0.09,0.45,2.0,,DECIMAL - REVIEW PRECISION
+promotions,applies_to,str,45,0,3,11.0,,,,,VARCHAR(50)
+promotions,applies_to_value,str,45,15,27,36.0,,,,,CHAR(36)
+promotions,start_date,str,45,0,45,10.0,,,,0.0,DATE
+promotions,end_date,str,45,0,45,10.0,,,,0.0,DATE
+promotions,description,str,45,0,45,110.0,,,,,VARCHAR(255)
+regions,region_id,str,8,0,8,36.0,,,,,CHAR(36)
+regions,name,str,8,0,8,3.0,,,,,VARCHAR(50)
+regions,country,str,8,0,1,2.0,,,,,VARCHAR(50)
+returns,partition_date,str,8762,0,1092,10.0,,,,0.0,DATE
+returns,return_id,str,8762,0,8762,36.0,,,,,CHAR(36)
+returns,transaction_id,str,8762,0,8218,36.0,,,,,CHAR(36)
+returns,item_id,str,8762,0,8585,36.0,,,,,CHAR(36)
+returns,date_id,str,8762,0,1062,10.0,,,,0.0,DATE
+returns,return_date,str,8762,0,1062,10.0,,,,0.0,DATE
+returns,reason_code,str,8762,396,6,18.0,,,,,VARCHAR(50)
+returns,quantity_returned,int64,8762,0,5,,1.0,5.0,,,INT
+returns,refund_amount,float64,8762,0,3285,,2.81,2470.55,2.0,,DECIMAL - REVIEW PRECISION
+returns,return_note,str,8762,0,8112,178.0,,,,,VARCHAR(255)
+stores,store_id,str,16,0,16,36.0,,,,,CHAR(36)
+stores,name,str,16,0,16,20.0,,,,,VARCHAR(50)
+stores,address,str,16,0,16,28.0,,,,,VARCHAR(50)
+stores,city,str,16,0,16,13.0,,,,,VARCHAR(50)
+stores,country,str,16,0,1,2.0,,,,,VARCHAR(50)
+stores,district_id,str,16,0,16,36.0,,,,,CHAR(36)
+stores,store_type,str,16,0,5,24.0,,,,,VARCHAR(50)
+stores,opened_at,str,16,0,14,10.0,,,,0.0,DATE
+suppliers,supplier_id,str,20,0,20,36.0,,,,,CHAR(36)
+suppliers,name,str,20,0,20,30.0,,,,,VARCHAR(50)
+suppliers,country,str,20,0,18,2.0,,,,,VARCHAR(50)
+suppliers,lead_time_days,int64,20,0,15,,2.0,30.0,,,INT
+suppliers,contact_email,str,20,0,20,27.0,,,,,VARCHAR(50)
+transactions,partition_date,str,164968,0,1095,10.0,,,,0.0,DATE
+transactions,transaction_id,str,164968,0,164968,36.0,,,,,CHAR(36)
+transactions,customer_id,str,164968,0,3140,36.0,,,,,CHAR(36)
+transactions,store_id,str,164968,0,16,36.0,,,,,CHAR(36)
+transactions,date_id,str,164968,0,1095,10.0,,,,0.0,DATE
+transactions,transaction_date,str,164968,0,164783,19.0,,,,0.0,DATETIME - REVIEW
+transactions,payment_method,str,164968,0,5,17.0,,,,,VARCHAR(50)
+transactions,channel,str,164968,0,3,17.0,,,,,VARCHAR(50)
+transactions,total_amount,float64,164968,0,94526,,2.91,6082.17,2.0,,DECIMAL - REVIEW PRECISION
+transactions,occasion,str,164968,0,146,53.0,,,,,VARCHAR(100)

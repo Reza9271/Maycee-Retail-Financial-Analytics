@@ -1,0 +1,16 @@
+﻿child_table,foreign_key,parent_table,primary_key,total_child_rows,null_foreign_keys,null_rate_pct,non_null_foreign_keys,orphan_rows,distinct_orphan_values,orphan_rate_pct,orphan_rate_all_rows_pct,referential_integrity_passed
+transactions,customer_id,customers,customer_id,164968,0,0.0,164968,0,0,0.0,0.0,True
+transactions,store_id,stores,store_id,164968,0,0.0,164968,0,0,0.0,0.0,True
+transactions,date_id,date_dim,date_id,164968,0,0.0,164968,0,0,0.0,0.0,True
+items,transaction_id,transactions,transaction_id,420016,0,0.0,420016,0,0,0.0,0.0,True
+items,product_id,products,product_id,420016,0,0.0,420016,0,0,0.0,0.0,True
+items,promotion_id,promotions,promotion_id,420016,315050,75.01,104966,0,0,0.0,0.0,True
+returns,transaction_id,transactions,transaction_id,8762,0,0.0,8762,0,0,0.0,0.0,True
+returns,item_id,items,item_id,8762,0,0.0,8762,0,0,0.0,0.0,True
+returns,date_id,date_dim,date_id,8762,0,0.0,8762,0,0,0.0,0.0,True
+products,category_id,categories,category_id,342,0,0.0,342,0,0,0.0,0.0,True
+products,brand_id,brands,brand_id,342,0,0.0,342,0,0,0.0,0.0,True
+products,supplier_id,suppliers,supplier_id,342,0,0.0,342,0,0,0.0,0.0,True
+stores,district_id,districts,district_id,16,0,0.0,16,0,0,0.0,0.0,True
+districts,region_id,regions,region_id,35,0,0.0,35,0,0,0.0,0.0,True
+categories,parent_category_id,categories,category_id,36,6,16.67,30,0,0,0.0,0.0,True

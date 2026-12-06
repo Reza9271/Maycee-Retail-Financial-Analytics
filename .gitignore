@@ -1,0 +1,69 @@
+
+# =====================================
+# Python
+# =====================================
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# =====================================
+# Environment & Credentials
+# =====================================
+.env
+.env.*
+!.env.example
+secrets/
+credentials.json
+
+# =====================================
+# Raw Dataset
+# =====================================
+01_data/
+
+# =====================================
+# VS Code Local Settings
+# =====================================
+.vscode/
+
+# =====================================
+# Temporary & Log Files
+# =====================================
+*.log
+*.tmp
+*.bak
+*.temp
+
+# =====================================
+# Excel Temporary Files
+# =====================================
+~$*.xlsx
+~$*.xlsm
+
+# =====================================
+# Power BI Temporary Files
+# =====================================
+*.pbix.autosave
+
+# =====================================
+# Operating System
+# =====================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+
+
+# =====================================
+# Detailed and Intermediate Reports
+# =====================================
+
+reports/**/*_anomalies*.csv
+reports/**/duplicate_records/
+reports/**/foreign_key_anomalies/
+reports/data_understanding/transaction_reconciliation_details.csv
+reports/data_understanding/unknown_customer_profile.csv
+reports/data_understanding/item_financial_validation_summary.csv

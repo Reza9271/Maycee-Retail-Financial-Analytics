@@ -1,0 +1,14 @@
+﻿table_name,total_rows,total_columns,duplicate_rows,rows_in_duplicate_groups,duplicate_groups,duplicate_rate_pct,affected_rows_rate_pct
+brands,37,3,0,0,0,0.0,0.0
+categories,36,3,0,0,0,0.0,0.0
+customers,3157,13,0,0,0,0.0,0.0
+date_dim,1095,12,0,0,0,0.0,0.0
+districts,35,3,0,0,0,0.0,0.0
+items,420016,11,0,0,0,0.0,0.0
+products,342,12,0,0,0,0.0,0.0
+promotions,45,9,0,0,0,0.0,0.0
+regions,8,3,0,0,0,0.0,0.0
+returns,8762,10,0,0,0,0.0,0.0
+stores,16,8,0,0,0,0.0,0.0
+suppliers,20,5,0,0,0,0.0,0.0
+transactions,164968,10,0,0,0,0.0,0.0

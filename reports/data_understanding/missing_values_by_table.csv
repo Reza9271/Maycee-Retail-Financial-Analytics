@@ -1,0 +1,14 @@
+﻿table_name,total_rows,total_columns,columns_with_missing,total_null_cells,total_empty_strings,total_whitespace_only,total_nan_values,total_missing_cells
+brands,37,3,0,0,0,0,0,0
+categories,36,3,1,6,0,0,0,6
+customers,3157,13,9,528,0,0,0,528
+date_dim,1095,12,1,1086,0,0,0,1086
+districts,35,3,0,0,0,0,0,0
+items,420016,11,1,315050,0,0,0,315050
+products,342,12,2,178,0,0,0,178
+promotions,45,9,1,15,0,0,0,15
+regions,8,3,0,0,0,0,0,0
+returns,8762,10,1,396,0,0,0,396
+stores,16,8,0,0,0,0,0,0
+suppliers,20,5,0,0,0,0,0,0
+transactions,164968,10,0,0,0,0,0,0

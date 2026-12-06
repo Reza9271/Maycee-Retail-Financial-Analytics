@@ -1,0 +1,14 @@
+﻿table_name,candidate_primary_key,total_rows,unique_key_values,null_key_count,null_key_rate_pct,duplicate_key_occurrences,rows_in_duplicate_groups,duplicate_key_groups,duplicate_key_rate_pct,is_unique_and_non_null
+brands,brand_id,37,37,0,0.0,0,0,0,0.0,True
+categories,category_id,36,36,0,0.0,0,0,0,0.0,True
+customers,customer_id,3157,3157,0,0.0,0,0,0,0.0,True
+date_dim,date_id,1095,1095,0,0.0,0,0,0,0.0,True
+districts,district_id,35,35,0,0.0,0,0,0,0.0,True
+items,item_id,420016,420016,0,0.0,0,0,0,0.0,True
+products,product_id,342,342,0,0.0,0,0,0,0.0,True
+promotions,promotion_id,45,45,0,0.0,0,0,0,0.0,True
+regions,region_id,8,8,0,0.0,0,0,0,0.0,True
+returns,return_id,8762,8762,0,0.0,0,0,0,0.0,True
+stores,store_id,16,16,0,0.0,0,0,0,0.0,True
+suppliers,supplier_id,20,20,0,0.0,0,0,0,0.0,True
+transactions,transaction_id,164968,164968,0,0.0,0,0,0,0.0,True

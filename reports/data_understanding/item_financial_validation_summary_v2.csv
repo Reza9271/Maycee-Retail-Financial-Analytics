@@ -1,0 +1,12 @@
+﻿check_name,affected_rows,affected_rate_pct
+line_total_mismatch,0,0.0
+gross_profit_mismatch,0,0.0
+invalid_quantity,0,0.0
+invalid_unit_price,0,0.0
+negative_cost,0,0.0
+negative_discount,0,0.0
+discount_exceeds_unit_price,0,0.0
+negative_line_total,0,0.0
+negative_gross_profit,0,0.0
+missing_promotion_with_discount,0,0.0
+promotion_without_discount,0,0.0

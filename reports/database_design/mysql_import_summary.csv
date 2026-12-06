@@ -1,0 +1,14 @@
+﻿table_name,source_rows,mysql_rows,difference,status
+brands,37,37,0,MATCH
+regions,8,8,0,MATCH
+suppliers,20,20,0,MATCH
+date_dim,1095,1095,0,MATCH
+customers,3157,3157,0,MATCH
+promotions,45,45,0,MATCH
+categories,36,36,0,MATCH
+districts,35,35,0,MATCH
+products,342,342,0,MATCH
+stores,16,16,0,MATCH
+transactions,164968,164968,0,MATCH
+items,420016,420016,0,MATCH
+returns,8762,8762,0,MATCH

@@ -1,0 +1,5 @@
+﻿group,total_customers,missing_phone,available_phone,missing_rate
+Overall,3157,520,2637,16.47
+During outage,188,188,0,100.0
+Outside outage,2968,331,2637,11.15
+Unknown registration date,1,1,0,100.0

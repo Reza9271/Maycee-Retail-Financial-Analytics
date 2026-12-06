@@ -1,0 +1,14 @@
+﻿table_name,row_count,column_count,parquet_file_count,schema_consistent
+brands,37,3,1,True
+categories,36,3,1,True
+customers,3157,13,1,True
+date_dim,1095,12,1,True
+districts,35,3,1,True
+items,420016,11,1,True
+products,342,12,1,True
+promotions,45,9,1,True
+regions,8,3,1,True
+returns,8762,10,1,True
+stores,16,8,1,True
+suppliers,20,5,1,True
+transactions,164968,10,1,True
