@@ -35,11 +35,11 @@ The solution integrates Python, MySQL, SQL, Microsoft Excel, Power Query, Power 
 
 ### Excel Executive Financial Dashboard
 
-![Excel Executive Dashboard](screenshots/excel_executive_dashboard1.webp)
+![Excel Executive Dashboard](screenshots/excel_executive_dashboard1.jpg)
 
 ### Power BI Interactive Financial Dashboard
 
-![Power BI Interactive Dashboard](screenshots/powerbi_interactive_dashboard.webp)
+![Power BI Interactive Dashboard](screenshots/powerbi_interactive_dashboard.jpg)
 
 Additional screenshots and detailed analytical reports are presented in the Dashboard Gallery section below.
 
@@ -557,13 +557,13 @@ The following screenshots showcase the Excel financial reporting, Power BI dashb
 
 Interactive financial KPIs, sales channel analysis, annual trends, profitability analysis, and store performance.
 
-![Executive Dashboard](screenshots/excel_executive_dashboard1.webp)
+![Executive Dashboard](screenshots/excel_executive_dashboard1.jpg)
 
-![Annual Financial Trends](screenshots/excel_executive_dashboard2.webp)
+![Annual Financial Trends](screenshots/excel_executive_dashboard2.jpg)
 
-![Revenue Distribution and Profit Margin](screenshots/excel_executive_dashboard3.webp)
+![Revenue Distribution and Profit Margin](screenshots/excel_executive_dashboard3.jpg)
 
-![Year-over-Year Growth and Store Ranking](screenshots/excel_executive_dashboard4.webp)
+![Year-over-Year Growth and Store Ranking](screenshots/excel_executive_dashboard4.jpg)
 
 ### Excel – Financial Statement
 
@@ -571,7 +571,7 @@ Annual financial reporting covering gross sales, discounts, revenue, refunds, ne
 
 COGS and gross profit are presented before returns adjustment.
 
-![Excel Financial Statement](screenshots/excel_financial_statement.webp)
+![Excel Financial Statement](screenshots/excel_financial_statement.jpg)
 
 ### Excel – What-if & Sensitivity Analysis
 
@@ -579,7 +579,7 @@ Financial scenario modeling using best-case, base-case, and worst-case assumptio
 
 The analysis evaluates the impact of revenue growth and changes in COGS on gross profit and gross profit margin.
 
-![Financial Scenario Analysis](screenshots/excel_what_if_analysis.webp)
+![Financial Scenario Analysis](screenshots/excel_what_if_analysis.jpg)
 
 ---
 
@@ -587,7 +587,7 @@ The analysis evaluates the impact of revenue growth and changes in COGS on gross
 
 Dynamic financial metric selection, field parameters, interactive slicers, bookmarks, and multidimensional financial performance analysis.
 
-![Interactive Dashboard](screenshots/powerbi_interactive_dashboard.webp)
+![Interactive Dashboard](screenshots/powerbi_interactive_dashboard.png)
 
 ### Power BI – Actual vs Budget Analysis
 
@@ -631,15 +631,15 @@ The model supports financial analysis, time intelligence, cross-dimensional filt
 
 ### Budget and Dimension Relationships
 
-![Data Model - Budget and Dimensions](screenshots/powerbi_data_model1.webp)
+![Data Model - Budget and Dimensions](screenshots/powerbi_data_model1.jpg)
 
 ### Sales and Returns Fact Tables
 
-![Data Model - Sales and Returns](screenshots/powerbi_data_model2.webp)
+![Data Model - Sales and Returns](screenshots/powerbi_data_model2.jpg)
 
 ### Product, Store and Customer Relationships
 
-![Data Model - Relationships](screenshots/powerbi_data_model3.webp)
+![Data Model - Relationships](screenshots/powerbi_data_model3.jpg)
 
 ---
 
