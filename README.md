@@ -33,7 +33,7 @@ The solution integrates Python, MySQL, SQL, Microsoft Excel, Power Query, Power 
 
 ### Excel Executive Financial Dashboard
 
-![Excel Executive Dashboard](screenshots/excel_executive_dashboard1.png)
+![Excel Executive Dashboard](screenshots/excel_executive_dashboard1.jpg)
 
 ### Power BI Interactive Financial Dashboard
 
