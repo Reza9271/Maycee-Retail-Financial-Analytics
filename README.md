@@ -1,4 +1,3 @@
-
 # Maycee Retail – Financial & Business Performance Analytics
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -12,8 +11,7 @@
 
 **Developed by Reza Ghorbani**
 
-[GitHub](https://github.com/Reza9271) |
-[LinkedIn](https://www.linkedin.com/in/reza-ghorbani-9271rg/)
+[GitHub](https://github.com/Reza9271) | [LinkedIn](https://www.linkedin.com/in/reza-ghorbani-9271rg/)
 
 ---
 
@@ -35,11 +33,11 @@ The solution integrates Python, MySQL, SQL, Microsoft Excel, Power Query, Power 
 
 ### Excel Executive Financial Dashboard
 
-![Excel Executive Dashboard](screenshots/excel_executive_dashboard1.jpg)
+![Excel Executive Dashboard](screenshots/excel_executive_dashboard1.png)
 
 ### Power BI Interactive Financial Dashboard
 
-![Power BI Interactive Dashboard](screenshots/powerbi_interactive_dashboard.jpg)
+![Power BI Interactive Dashboard](screenshots/powerbi_interactive_dashboard.png)
 
 Additional screenshots and detailed analytical reports are presented in the Dashboard Gallery section below.
 
@@ -631,16 +629,15 @@ The model supports financial analysis, time intelligence, cross-dimensional filt
 
 ### Budget and Dimension Relationships
 
-![Data Model - Budget and Dimensions](screenshots/powerbi_data_model1.jpg)
+![Data Model - Budget and Dimensions](screenshots/powerbi_data_model1.png)
 
 ### Sales and Returns Fact Tables
 
-![Data Model - Sales and Returns](screenshots/powerbi_data_model2.jpg)
+![Data Model - Sales and Returns](screenshots/powerbi_data_model2.png)
 
 ### Product, Store and Customer Relationships
 
-![Data Model - Relationships](screenshots/powerbi_data_model3.jpg)
-
+![Data Model - Relationships](screenshots/powerbi_data_model3.png)
 ---
 
 ## Repository Structure
@@ -812,4 +809,4 @@ Python | SQL | MySQL | Microsoft Excel | Power Query | Power BI | DAX | Git
 
 ---
 
-*This project was developed for educational, analytical, and professional portfolio purposes using synthetic retail data.*
+**This project was developed for educational, analytical, and professional portfolio purposes using synthetic retail data.**
